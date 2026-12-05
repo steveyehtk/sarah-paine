@@ -1,10 +1,10 @@
-# Sarah Paine 影片重點介紹與選片指南（27 支完整影片）
+# Sarah Paine 影片重點介紹與選片指南（28 支完整影片）
 
-> 這份指南做什麼：把 Sarah C. M. Paine 的 27 支完整講座／長訪談逐支列出重點介紹，並在開頭提供「先看哪支」的快速選片區，讓你依目的挑片。每支影片都是獨立的一支——不合併、不以任何一支取代另一支；逐支列表按日期先後排序，每支以「日期＋場合」為主標示，整理編號（01–28）只作輔助對照。
+> 這份指南做什麼：把 Sarah C. M. Paine 的 28 支完整講座／長訪談逐支列出重點介紹，並在開頭提供「先看哪支」的快速選片區，讓你依目的挑片。每支影片都是獨立的一支——不合併、不以任何一支取代另一支；逐支列表按日期先後排序，每支以「日期＋場合」為主標示，整理編號（01–29）只作輔助對照。
 >
 > 資料來源：`~/workspace/sarah-paine/transcripts/CATALOG.md`（日期、時長、YouTube ID、原集數標籤、建議學習順序、主題交集）與 `~/workspace/sarah-paine/CONSOLIDATION.md`（每支影片的獨有內容與共享概念，皆出自逐字稿原文）。本指南未使用其他來源，未上網另找資料。
 >
-> 誠實標註：日期或時長在 CATALOG 標為「約」「待核對」者，本指南照樣標示，不補、不猜。原集數標籤照原頻道保留：13 號為 NWC INS Lecture Series **Lecture 3**、14 號為 Decoding Geopolitics **#60**、15 號為 **Part 2**、12 號為 **2025 INS Lecture**（原標題本身無 Lecture 編號）、28 號影片描述稱「part 2 of 3」但無法從影片本身驗證，標為**待核對**。6 分鐘短剪輯（整理編號 27）不計入 27 支，只在文末附註一列。
+> 誠實標註：日期或時長在 CATALOG 標為「約」「待核對」者，本指南照樣標示，不補、不猜。原集數標籤照原頻道保留：13 號為 NWC INS Lecture Series **Lecture 3**、14 號為 Decoding Geopolitics **#60**、15 號為 **Part 2**、12 號為 **2025 INS Lecture**（原標題本身無 Lecture 編號）、28 號影片描述稱「part 2 of 3」但無法從影片本身驗證，標為**待核對**。6 分鐘短剪輯（整理編號 27）不計入 28 支，只在文末附註一列。
 
 ---
 
@@ -17,6 +17,10 @@
 - **2023-10-04 Dwarkesh 長播客講座**（整理編號 01）— 全套框架的奠基之作，先看這支，後面各支的概念都從這裡長出來。
 - **2025-11-20 Foreign Affairs 雜誌訪談**（整理編號 16）— 33 分鐘，海權 vs 陸權最精煉的表述，適合作為入門第二支。
 
+### 只有 20 分鐘
+
+- **2026-10-09 Portsmouth Athenaeum 現場講座**（整理編號 29，約 20:40）— 全系列最短的海權框架講座，馬漢六條件一次講清。
+
 ### 只有 30 分鐘左右
 
 - **2025-04-23 Decoding Geopolitics #60**（整理編號 14，33:31）— 大戰略定義最完整的一支短訪談。
@@ -28,8 +32,8 @@
 ### 想懂框架（大戰略、海權 vs 陸權）
 
 - **2023-10-04 Dwarkesh 長播客講座**（整理編號 01）— grand strategy、pivotal error、Death Ground 首次系統定義。
-- **2025-01-28 美國海軍戰爭學院 2025 INS Lecture**（整理編號 12）— 27 支中學術框架最完整：馬漢六項前提、鯨魚 vs 大象、獵象戰略。
-- **2026-06-09 Dwarkesh 長播客講座**（整理編號 09）— 全系列最系統的框架陳述：馬漢、麥金德、斯皮克曼一次講清。
+- **2025-01-28 美國海軍戰爭學院 2025 INS Lecture**（整理編號 12）— 28 支中學術框架最完整：馬漢六項前提、鯨魚 vs 大象、獵象戰略。
+- **2026-06-09 Dwarkesh 長播客講座**（整理編號 09）— 全系列最系統的框架陳述：馬漢、麥金德、斯皮克曼一次講清。另有 2026-10-09 現場版（整理編號 29），同一框架的 20 分鐘現場濃縮，含 2026 年關稅與伊朗戰爭新內容。
 - **2025-04-23 Decoding Geopolitics #60**（整理編號 14）— 大戰略的正式定義與戰術／作戰／戰略三層次。
 
 ### 想懂俄中關係
@@ -42,7 +46,7 @@
 
 ### 想懂冷戰（蘇聯為何輸）
 
-- **2020-09-29 美國海軍戰爭學院講座（Lecture 3）**（整理編號 13）— 冷戰論述細節最完整的版本，也是 27 支中最早的一支。
+- **2020-09-29 美國海軍戰爭學院講座（Lecture 3）**（整理編號 13）— 冷戰論述細節最完整的版本，也是 28 支中最早的一支。
 - **2025-12-19 Dwarkesh 長播客講座**（整理編號 08）— 巡迴反駁「雷根一人贏了冷戰」，結論是「全都要」（it took all of the above）。
 - **2025-01-28 美國海軍戰爭學院 2025 INS Lecture**（整理編號 12）— 冷戰教訓加上「前進方向」，是 13 號所沒有的第三段。注意：12 號與 13 號是兩支獨立講座，冷戰中段敘述高度重疊，但各有獨有段落，不可互相取代。
 
@@ -56,6 +60,7 @@
 
 - **2025-06-27 Decoding Geopolitics Part 2**（整理編號 15）— 習近平「鐵了心要拿台灣」、攻台代價與印度因素。
 - **2026-11-08（或 11-09，待核對）This Is The World 時事訪談**（整理編號 23）— 台灣民主與攻台風險，含「西伯利亞換台灣」的設想。
+- **2026-10-09 Portsmouth Athenaeum 現場講座**（整理編號 29）— Q&A：台灣對習近平是「a stupid thing」，「低垂的果實也許是西伯利亞」；與 23 號「西伯利亞換台灣」設想對照。
 - **日期待核對 This Is The World 時事訪談**（整理編號 24）— 格陵蘭、北約與核戰風險；台灣晶圓廠遭摧毀論在此重述。
 - 另外，**2023-10-04 Dwarkesh 講座**（整理編號 01）有台灣情境長篇討論（制裁／timeout 而非直接開戰），**2025-09-05 Dwarkesh 講座**（整理編號 07）的 Q&A 也有台灣戰爭情境（晶圓廠是第一個犧牲品）。
 
@@ -67,7 +72,8 @@
 
 ### 想看她對當代美國的最新判斷
 
-- **2026-10-29 Diary of a CEO 長播客訪談**（整理編號 11）— 美國「gone rogue」、被排除在「民主核心」之外，27 支中對美國判斷最嚴厲的一支。
+- **2026-10-29 Diary of a CEO 長播客訪談**（整理編號 11）— 美國「gone rogue」、被排除在「民主核心」之外，28 支中對美國判斷最嚴厲的一支。
+- **2026-10-09 Portsmouth Athenaeum 現場講座**（整理編號 29）— 美國「committed a pivotal error… We're no longer trustworthy」，與 11 號「gone rogue」並列為 2026 年 10 月的兩個現場判斷。
 - **2026-11-08（或 11-09，待核對）This Is The World 時事訪談**（整理編號 23）— 日期最晚的一批訪談之一：「民主核心」若被逼急，可能轉向與中國合作。
 - **約 2026-07 至 08 This Is The World 觀眾問答**（整理編號 20）— 語言最激烈的一支，含她對普丁動用核武看法的公開修正。
 
@@ -81,7 +87,7 @@
 
 ---
 
-## 二、逐支列表（按日期先後，共 27 支）
+## 二、逐支列表（按日期先後，共 28 支）
 
 ### 1. 2020-09-29 美國海軍戰爭學院講座（NWC INS Lecture Series, Lecture 3）
 
@@ -92,7 +98,7 @@
 
 重點介紹：
 
-- 27 支中最早的一支，也是冷戰論述細節最完整的版本：雷根三場演說原文、蘇聯軍費佔比的層級（CIA 估 20%、可能 40–50% 甚至 70–75%）、俄國人自己的證言（Shevardnadze、Yeltsin 等）。
+- 28 支中最早的一支，也是冷戰論述細節最完整的版本：雷根三場演說原文、蘇聯軍費佔比的層級（CIA 估 20%、可能 40–50% 甚至 70–75%）、俄國人自己的證言（Shevardnadze、Yeltsin 等）。
 - 波蘭—東德連鎖的逐日數字：團結工會在可競選席次全勝、萊比錫 7 萬人示威、一週內 130 萬人在 210 個地點示威、Schabowski 記者會說溜嘴打開柏林圍牆。
 - 德國統一的金錢軌跡最詳細：Kohl 先後付東德 5 億馬克、匈牙利 5 億馬克、承諾 50 億馬克、付蘇聯 150 億馬克援助加為歸國蘇軍建房；布希與 Kohl 約定不羞辱戈巴契夫。
 - 戈巴契夫的四項錯誤假設（歷史不可逆、東歐人視他為解放者、華約解散則北約亦解散、美國會反對德國統一），以及第三世界「non-performing」客戶拖垮蘇聯的論證。
@@ -160,7 +166,7 @@
 
 重點介紹：
 
-- 27 支中學術框架最完整的一支，分三段：當代地緣政治、冷戰如何結束、前進方向；第一段與第三段是 2020 年 Lecture 3 所沒有的。
+- 28 支中學術框架最完整的一支，分三段：當代地緣政治、冷戰如何結束、前進方向；第一段與第三段是 2020 年 Lecture 3 所沒有的。
 - 馬漢六項前提逐項檢驗中俄：兩國鄰國比任何國家都多、俄羅斯內部運輸網「remains lamentable」、兩國皆無穩定制度（「dictator for life does not remotely qualify」）。
 - 英國「獵象戰略」五規則：保持本土經濟成長、不讓敵象覓食、「rent an elephant」、找邊緣戰場、絕不正面硬碰大陸強權；這是「strategy of exhaustion」。
 - 貨櫃革命的量化對比：最大貨櫃船約 21,000 箱、火車僅 600 箱；對一帶一路的評價是「give me a break」。
@@ -279,7 +285,7 @@
 
 重點介紹：
 
-- 27 支中海權／陸權框架最精煉的一支：「The whole point of the maritime order is one country doesn't own it」——沒有人擁有它，大家才願意加入。
+- 28 支中海權／陸權框架最精煉的一支：「The whole point of the maritime order is one country doesn't own it」——沒有人擁有它，大家才願意加入。
 - 馬漢 vs 麥金德：麥金德看對了入侵俄國是錯誤，卻漏看「exterior lines of communication by oceans that's where all the money is」；俄國的「敲詐」傳統可追溯到蒙古帝國的收稅人角色。
 - 美國正在轉向（本支是語氣急轉點）：「tearing up our alliance system and also tearing up our scientific expertise is doing our enemies work」；對盟友課「ruinous tariffs」；歐洲將用約 10 年重組安全架構，「We won't be part of it」。
 - 中國三根合法性支柱（道德統治、經濟繁榮、領土完整）逐一動搖；普丁與中國對自由秩序皆有無限目標，但「backing them into a corner is also insane」，被逼到牆角的獨裁者最後一招是核武。
@@ -457,7 +463,25 @@
 
 看這支的時機：想懂「為什麼戰爭容易開始、難以結束」的完整理論時，這是唯一專論此題的一支。
 
-### 23. 2026-10-25 Pyotr Kurzin｜Geopolitics 訪談（The Global Gambit）
+### 23. 2026-10-09 Portsmouth Athenaeum 現場講座（2026 Current Event Series）
+
+- 原標題：Sarah Paine: Why Russia and China Fail the Test Every Sea Power Must Pass
+- 整理編號：29
+- 時長：約 20:40（推算，待核對）
+- 連結：https://www.youtube.com/watch?v=b1QstSUmj6w
+
+重點介紹：
+
+- 28 支中最短的海權框架講座：馬漢六項前提（護城河、密集內陸運輸網、可靠出海口、密集沿海人口、商業導向經濟、支持商業並資助海軍的穩定政府）一次講清，俄中「沒有一項齊全」——無護城河、各與 14 國接壤；俄國運輸網「lamentable」、中國在改善；兩國都只有可被封鎖的狹窄海域；俄國無密集沿海人口、無商業導向經濟；兩國皆無透明定期輪替的穩定政府。
+- 陸權帝國的玩法一次講透：鄰國皆威脅、不可打兩面戰爭、不可讓大國貼邊境、逐個收拾鄰國、設緩衝區、挑撥鄰國互鬥、當「豺狼國家」等獅子打累再搶食；「How much territory is enough?」——普丁已是世界最大國家，「apparently not enough」；並提醒此戰略在工業革命前高度有效，搞砸了帝國會永遠消失（沙俄、帝制中國）。
+- 英國「獵象」戰略與一帶一路陸路的算術：1960 年平均油輪 2 萬載重噸，現在最小的超大型油輪 25 萬噸；火車幸運時載 600 個貨櫃，最大貨櫃船 21,000 個以上、貨值逾 10 億美元；陸路還要連續軌道＋同一軌距，沿線又是最不穩定地區——「Good luck with that」。
+- 2026 年新內容（09 號沒有）：增長數學——增長慢 2%，倍增時間從 23 年變 70 年，「be careful whom you tariff and be careful on what wars you start」；伊朗戰爭推高能源價格、威脅化肥供應；美國「committed a pivotal error」，搞垮同盟體系，「We're no longer trustworthy… it takes generations」。
+- Q&A：台灣對習近平是「a stupid thing」，「the low-hanging fruit is Siberia」；中國在烏蘇里江疏浚，可能是運貨、也可能運軍艦，「I don't know」；結尾「You don't need to own territory… just rent an Airbnb」。
+- 限制照實標：頻道自述刪了開場、數段內容與大部分 Q&A；開頭 0:00「Coming up」預告與正文重複，逐字稿按字幕順序照錄；最後約 1.5 分鐘是頻道查核旁白（四項查核），不是 Paine 的話，未收進逐字稿；石油佔蘇聯預算 55% 的說法因無法核實而被剪掉，不在本片中。
+
+看這支的時機：只有 20 分鐘、想一次聽懂馬漢六條件與俄中為何通不過海權測驗時；或想看她 2026 年對關稅、伊朗戰爭與美國同盟信任的最短版本。與 09 號（2026-06-09 Dwarkesh，1 小時以上）是同一框架、不同場合，不可互相取代。
+
+### 24. 2026-10-25 Pyotr Kurzin｜Geopolitics 訪談（The Global Gambit）
 
 - 原標題：Ukraine Just Unleashed A Huge New Drone Problem for Putin | Sarah Paine
 - 整理編號：26
@@ -476,7 +500,7 @@
 
 看這支的時機：想聽伊朗戰爭與荷莫茲分析時看這支；若你是衝著標題的無人機主題來的，先知道逐字稿裡沒有這部分。
 
-### 24. 2026-10-26 This Is The World 時事訪談
+### 25. 2026-10-26 This Is The World 時事訪談
 
 - 原標題：Sarah Paine: The Iran War and the Future of American Power | Interview
 - 整理編號：22
@@ -493,7 +517,7 @@
 
 看這支的時機：想專門理解伊朗戰爭為何是「第二個關鍵錯誤」時。
 
-### 25. 2026-10-29 Diary of a CEO 長播客訪談
+### 26. 2026-10-29 Diary of a CEO 長播客訪談
 
 - 原標題：WW3 Threat Expert: The Warning We Are Ignoring
 - 整理編號：11
@@ -502,7 +526,7 @@
 
 重點介紹：
 
-- 27 支中唯一以「美國自身已成為問題」為主軸、時事細節最多的一支：伊朗戰爭是「probably one of the most incompetent wars in human history」，「trashed the US economy. It has blown the US alliance system」。
+- 28 支中唯一以「美國自身已成為問題」為主軸、時事細節最多的一支：伊朗戰爭是「probably one of the most incompetent wars in human history」，「trashed the US economy. It has blown the US alliance system」。
 - 川普被明確列為大陸主義者，與俄、中並列：「Russia, China, Donald Trump」；美國「gone rogue」、「we will never be the trusted partner ever again. It's done」。
 - 「民主核心」（democratic core）定義：日本、韓國、台灣、紐西蘭、澳洲、加拿大——美國被排除在外；歐洲正在自組 Baltic Eight、自建支付系統、抵制美貨；加拿大總理 Carney 組織「middle powers」。
 - 分析工具密集：A 型／B 型美國傲慢、正面目標 vs 負面目標（負面目標無法證明）、「情勢 vs 問題」、複利數學最公式化的表述（1% 成長 70 年翻倍、3% 則 23 年）。
@@ -510,7 +534,7 @@
 
 看這支的時機：想看她對當代美國最完整、最嚴厲的總診斷時。
 
-### 26. 2026-11-08（或 11-09，待核對）This Is The World 時事訪談
+### 27. 2026-11-08（或 11-09，待核對）This Is The World 時事訪談
 
 - 原標題：Sarah Paine: China's Rise, America's Retreat and Russia's Future | [INTERVIEW]
 - 整理編號：23（日期待核對：11-08 或 11-09）
@@ -527,7 +551,7 @@
 
 看這支的時機：想用一支訪談走完中國從鄧到習的轉折，並對照台灣處境時。
 
-### 27. 日期待核對 This Is The World 時事訪談
+### 28. 日期待核對 This Is The World 時事訪談
 
 - 原標題：Sarah Paine: Greenland, WW3, NATO and the Risk of Nuclear War [INTERVIEW]
 - 整理編號：24（日期待核對；時長亦待確認）
@@ -548,15 +572,16 @@
 
 ## 三、附註
 
-### 短剪輯（不計入 27 支）
+### 短剪輯（不計入 28 支）
 
 | 整理編號 | 標題 | 頻道 | 日期 | 時長 | 連結 | 備註 |
 |---|---|---|---|---|---|---|
-| 27 | Sarah Paine: How Putin is Destroying Russia as Great Power | Pyotr Kurzin \| Geopolitics | 2026-02-13 | 06:06 | https://www.youtube.com/watch?v=Ha-Ch8VeTL0 | 6 分鐘短剪輯，逐字稿已留存（1,286 字），不計入 27 支。內容是三個概念最凝鍊的表述：pivotal error 的完整定義與反事實（普丁若停在克里米亞）、death ground 的雙向翻轉、value of the object 的不對稱（對烏克蘭人是生存攸關、對俄羅斯人只是 feel-good moment）；並預測俄羅斯「wind up like North Korea give it a generation or two」、警告「Going after Greenland would be a pivotal error for the United States」。它是否剪自 28 號所屬系列的後續訪談，僅憑逐字稿無法確認，不與任何長訪談合併。 |
+| 27 | Sarah Paine: How Putin is Destroying Russia as Great Power | Pyotr Kurzin \| Geopolitics | 2026-02-13 | 06:06 | https://www.youtube.com/watch?v=Ha-Ch8VeTL0 | 6 分鐘短剪輯，逐字稿已留存（1,286 字），不計入 28 支。內容是三個概念最凝鍊的表述：pivotal error 的完整定義與反事實（普丁若停在克里米亞）、death ground 的雙向翻轉、value of the object 的不對稱（對烏克蘭人是生存攸關、對俄羅斯人只是 feel-good moment）；並預測俄羅斯「wind up like North Korea give it a generation or two」、警告「Going after Greenland would be a pivotal error for the United States」。它是否剪自 28 號所屬系列的後續訪談，僅憑逐字稿無法確認，不與任何長訪談合併。 |
 
 ### 待核對事項（比照 CATALOG 與 CONSOLIDATION 的標示）
 
 - **28 號集數**：影片描述稱「part 2 of 3」，無法從影片本身驗證，不當作已確認集數；其逐字稿在 pivotal error 定義第一句即截斷，無結尾。
+- **29 號（Portsmouth 現場講座）**：剪輯版（頻道自述刪開場、數段內容與大部分 Q&A）；結尾約 1.5 分鐘為頻道查核旁白，未收進逐字稿；時長約 20:40 為推算，待核對；「石油佔蘇聯預算 55%」的說法因無法核實而被剪掉，不在本片中。
 - **26 號標題**：標題講 drone，逐字稿正文 0 次提及 drone，主題實為伊朗戰爭／荷莫茲海峽與美國衰退；另逐字稿有一段 NDS 對話疑似重播，僅憑文字無法核實。
 - **日期約估／待核對**：17 號（約 2026-03）、18 號（約 2026-04）、20 號（約 2026-07 至 08）、21 號（約 2026-09）、23 號（2026-11-08 或 11-09）、24 號（日期與時長皆待核對）。本指南逐支列表的排序在這幾支之間是近似的。
 - **16 號精確時長**：逐字稿檔頭所載「0:33:32」與 14 號完全相同，疑為抄錄重複；CATALOG 僅寫「33 分鐘」，精確時長無法從逐字稿確認。
